@@ -1,0 +1,189 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-size: large;
+    font-weight: 600;
+}
+.section-hero{
+    background: lightgray;
+    height: 400px;
+    margin-top: 30px;
+}
+.hero-section{
+    display: flex;
+    justify-content: space-between;
+    
+    gap: 30px;
+    
+
+
+
+}
+.four-rectangles{
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    width: 300px;
+    
+
+}
+.one-rectangle{
+    
+    background: darkcyan;
+    width: 300px;
+    height: 20px;
+}
+.two-rectangle,
+.three-rectangle,
+.four-rectangle{
+    background:white;
+    width: 300px;
+    height: 20px;
+    
+    
+}
+.left-side{
+
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-left: 240px;
+    margin-top: 30px;
+    
+    
+    
+}
+.left-hero-square{
+    display: flex;
+    gap: 20px;
+}
+.right-side{
+    
+    flex: 1;
+    
+    margin-top: 30px;
+    
+    
+}
+.left-square-left{
+    display: flex;
+    flex-direction: column;
+}
+.left-square-right{
+    display: flex;
+    flex-direction: column;
+}
+.square-equal{
+    background: darkcyan;
+    width: 140px;
+    height: 140px;
+    margin-top: 20px;
+    margin-bottom: 8px;
+}
+.small-rectangle{
+    background: white;
+    margin-top: 5px;
+    width: 120px;
+    margin-left: 10px;
+    height: 20px;
+}
+.right-hero-square{
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+    
+    margin-right: 250px;
+}
+.big-square{
+    background: darkcyan;
+    width: 250px;
+    height: 250px;
+    margin-bottom: 8px;
+
+}
+.big-rectangle{
+    width: 250px;
+    background: white;
+    margin-top: 5px;
+    height: 20px;
+
+}
+/* second sec */
+.sec-section{
+    background: wheat;
+    height: 520px;
+    margin-top: 20px;
+
+}
+.content{
+    display: flex;
+    flex-direction: column;
+
+}
+.flex-four{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    margin-inline: 245px;
+}
+.squa{
+    width: 100px;
+    height: 100px;
+    background: darkcyan;
+    margin-bottom: 10px;
+}
+.rec{
+    
+    width: 100px;
+    height: 10px;
+    background: gray;
+
+}
+
+.white-box{
+    margin-top: 50px;
+    background: white;
+    display: flex;
+    justify-content: space-between;
+    height: 250px;
+    margin-inline: 245px;
+}
+.left-squa{
+    height: 200px;
+    width: 200px;
+    background: darkcyan ;
+    margin: 20px;
+}
+.fir-rec{
+    background: gray;
+    width: 350px;
+    margin-top: 20px;
+    height: 30px;
+}
+.sec-rec{
+    background: lightgrey;
+    width: 350px;
+    margin-top: 8px;
+    height: 20px;
+
+}
+.thi-rec{
+    background: lightgrey;
+    width: 350px;
+    margin-top: 5px;
+    height: 20px;
+
+}
+.right-rec{
+    margin-right: 20px;
+
+}
+
+
+footer{
+    
+    background: gray;
+    height: 50px;
+
+}
